@@ -1,0 +1,11 @@
+#pseudo 10
+real valorCompra, valorFinal
+
+ler(valorCompra)
+
+se valorCompra > 100.00:
+    valorFinal <- valorCompra * 0.9
+senao:
+    valorFinal <- valorCompra * 0.95
+
+escrever("Valor final com desconto aplicado: ", valorFinal)

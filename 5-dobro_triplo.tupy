@@ -1,0 +1,12 @@
+#pseudo 5
+
+real a 
+
+ler(a)
+
+se a > 0.0:
+    escrever("O número é positivo, seu dobro é: ", a * 2)
+senao se a < 0.0:
+    escrever("O número é negativo, seu triplo é: ", a * 3)
+senao:
+    escrever("O número é 0, caso inválido!")

@@ -1,0 +1,8 @@
+# Desafio Pseudocódigo 1
+real a, b, c 
+ler(a, b, c)
+
+se a + b < c:
+    escrever("Soma de A + B =", a + b, "É menor que C = ", c)
+senao:
+    escrever("Soma de A + B =", a + b, "É maior que C = ", c)

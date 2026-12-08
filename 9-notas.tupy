@@ -1,0 +1,9 @@
+#pseudo 9
+real nota
+ler(nota)
+se nota >= 0.0 e nota <= 10.0:
+    se nota >= 7.0: escrever("Aprovado")
+    se nota < 5.0: escrever("Reprovado")
+    se nota < 7.0 e nota >= 5.0: escrever("Recuperação")
+senao:
+    escrever("Nota inválida")

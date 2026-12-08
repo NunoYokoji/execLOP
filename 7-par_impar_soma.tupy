@@ -1,0 +1,12 @@
+#pseudo 7
+
+real numero, resultado
+
+ler(numero)
+
+se numero mod 2.0 == 0.0:
+    resultado <- numero + 5.0
+    escrever("O número ", numero, " é par, somado com 5 o resultado é: ", resultado)
+senao:
+    resultado <- numero + 8.0
+    escrever("O número ", numero, " é ímpar, somado com 8 o resultado é: ", resultado)

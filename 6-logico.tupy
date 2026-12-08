@@ -1,0 +1,13 @@
+#pseudo 6
+
+lógico afirmacao1, afirmacao2
+
+ler(afirmacao1, afirmacao2)
+
+se afirmacao1 == afirmacao2:
+    se afirmacao1 == verdadeiro:
+        escrever("Ambas são verdadeiras!")
+    senao: 
+        escrever("Ambas são falsas!")
+senao:
+    escrever("As afirmações são opostas")
